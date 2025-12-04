@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "LaypPad",
+    "slug": "LaypPad",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/Logo1.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "extra": {
+      "EXPO_PUBLIC_SUPABASE_URL": "",
+      "EXPO_PUBLIC_SUPABASE_ANON_KEY": "",
+      "router": {},
+      "eas": {
+        "projectId": "62731604-df30-4a4a-95c0-db084fbb5e8f"
+      }
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/Logo1.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.jacob_anselmo.LaypPad"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/LOGO.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/Text.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "imageWidth": 400
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
