@@ -1,3 +1,15 @@
+# Group Members
+- Jacob Josh A. Tubo
+- Edgar Leguro
+- Edsan Leguro
+- Nic Quilnet
+- McWayne Allyson Abante
+- John Kevin Ojario
+- Alejandro Joyohoy
+
+## Description
+- This project is a full-featured CRUD (Create, Read, Update, Delete) application designed to handle multimedia content, including images, videos, and text-based posts. It provides a simple and intuitive interface where users can upload, view, edit, and delete different types of media.
+
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
@@ -50,14 +62,3 @@ Join our community of developers creating universal apps.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
 
 
-# Group Members
-- Jacob Josh A. Tubo
-- Edgar Leguro
-- Edsan Leguro
-- Nic Quilnet
-- McWayne Allyson Abante
-- John Kevin Ojario
-- Alejandro Joyohoy
-
-## Description
-- This project is a full-featured CRUD (Create, Read, Update, Delete) application designed to handle multimedia content, including images, videos, and text-based posts. It provides a simple and intuitive interface where users can upload, view, edit, and delete different types of media.
